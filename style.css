@@ -1,0 +1,10 @@
+/* style.css - small custom styles */
+body {
+  background-color: #f8f9fa;
+}
+.card { box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+.table .actions { width: 160px; }
+.form-required::after {
+  content: " *";
+  color: #d9534f;
+}
